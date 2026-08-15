@@ -4,7 +4,7 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](https://github.com/nreyesan/primerRepo2026/wiki/Proyecto.md)
+[Explicación del proyecto](/Proyecto.md)
 
 [Arquitectura](/Arquitectura.md)
 
